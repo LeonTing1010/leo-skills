@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "leo-skills",
+  "description": "Leo's personal engineering-methodology skills + the typed-loop agentic loop. Orthogonal to the Tap product (which lives in the taprun marketplace).",
+  "owner": {
+    "name": "Leo"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "description": "Engineering-methodology skills derived from first principles: engineering-philosophy, first-principle-audit, constraint-driven-development, writing-plans, writing-adrs, verify, run-task, probe-first, demand-archaeologist, demand-stream-run, loom, plus jimeng-generator.",
+      "source": "./plugins/skills",
+      "category": "development",
+      "author": {
+        "name": "Leo"
+      }
+    },
+    {
+      "name": "typed-loop",
+      "description": "A well-typed agentic loop — the stop condition is an external verify command's exit code, not the agent's self-judged promise. Deterministic ratchet (git checkpoint + revert-on-regression), decreasing failure measure, red-team-until-dry, honest human gate.",
+      "source": "./plugins/typed-loop",
+      "category": "development",
+      "author": {
+        "name": "Leo"
+      }
+    }
+  ]
+}
