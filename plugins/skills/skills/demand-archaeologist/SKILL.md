@@ -954,6 +954,14 @@ This requires ALL Phase 2 data. Do not synthesize early.
 
 **Prioritize medium gaps and accessibility gaps.** Structural gaps don't disappear next month.
 
+**落差 = 边界套利的几张脸。** 地区迁移 / 平台迁移 / 信息壁垒 / 需求分散,本质都是"两侧不均衡的一条边界";可及性落差与介质落差是它的结构化命名。判一条缝耐不耐久,只问一个反事实:
+
+> **一个拿钱的理性对手明天注意到这条缝,要多久、花多少才能抹平它?**
+> - 答"很久 / 很贵"(撑它的是语言 / 合规 / 本地信任 / 需求异质 / 圈子门票等**结构性障碍**)→ 可及性 / 介质落差 → **DURABLE,真缝**。
+> - 答"发条朋友圈 / 上个线"(撑它的只是"还没人注意")→ 认知落差 → **FRAGILE,倒计时**。
+
+第二筛(接 loom 时间箭头):优先挑**你已站在供给富侧**的边界——跨越对你便宜、且结果立即可验证。
+
 #### Kill Criteria Checklist — Hard Kills, Not Risk Flags
 
 Before continuing, run every candidate through the kill checklist. **Any single criterion met → not a standalone product.** Kill criteria are not risk flags — risks can be managed, kills must be executed.

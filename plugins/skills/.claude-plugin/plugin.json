@@ -1,7 +1,7 @@
 {
   "name": "skills",
   "version": "0.1.0",
-  "description": "Leo's engineering-methodology skills derived from first principles: engineering-philosophy, first-principle-audit, constraint-driven-development, writing-plans, writing-adrs, verify, run-task, probe-first, demand-archaeologist, demand-stream-run, loom, plus jimeng-generator. Orthogonal to the Tap product.",
+  "description": "Leo's engineering-methodology skills derived from first principles: engineering-philosophy, first-principle-audit, constraint-driven-development, writing-plans, writing-adrs, verify, run-task, probe-first, beachhead-ladder, demand-archaeologist, demand-stream-run, loom, plus jimeng-generator. Orthogonal to the Tap product.",
   "author": {
     "name": "Leo"
   }

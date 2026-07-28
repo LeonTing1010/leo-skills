@@ -72,6 +72,11 @@ The only validation that counts = **a real person pays a cost for something that
 
 **Demand can only be measured, never simulated. The currency of measurement is behavior that is expensive to fake. Never let AI "prove" the idea.** The operative quantity is always **cost-to-fake**, never cost-to-emit (a post that says "I spent hours on this" but was cheap to fake is still noise).
 
+**信任 ↔ 可验证性是替代品(冷启动的免信任杠杆)** — 买家掏钱只需两者之一:**信任高** → 卖得动看不见的承诺(陪跑/咨询/"以后你会成");**可验证性高** → 不需要信任,他当场看到结果对不对。冷启动信任≈0 且短期造不出 → 别在信任那条腿使劲,**把 offer 设计成"立即、当场、买家自己能判"的结果**,信任需求归零;"为什么付钱给你"随之消失——他付之前就验了。
+- 判据:一个 offer 的 **验证延迟 × 结果对买家自身努力的依赖** 越高,需要的信任越多。陪跑两项都拉满(延迟数月 + 全看学员自己)= 最吃信任 = 冷启动最不该先卖的。
+- 推论:第一个探针选「**当场交付、满意再付**」的可验证成品。它顺手堵死假阴性——零付款 = 真没需求,不是死于没信任。
+- 代价(别被爽到):立即可验证的东西通常也易被复制(低护城河)。对第一步无所谓——你要干净的需求信号,不是护城河;护城河靠后续攒的关系,不靠这一锤。
+
 ## KILL list (looks like this → cut it, skip the gates)
 
 - Pitch is "mine is more accurate / faster / more deterministic" → moat ≠ engine; copyable; treat as a commodity.

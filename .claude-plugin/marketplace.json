@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "leo-skills",
-  "description": "Leo's personal engineering-methodology skills + the typed-loop agentic loop. Orthogonal to the Tap product (which lives in the taprun marketplace).",
+  "name": "cc-skills",
+  "description": "CC plugin marketplace with engineering-methodology skills + the typed-loop agentic loop. Orthogonal to the Tap product (which lives in the taprun marketplace).",
   "owner": {
     "name": "Leo"
   },
